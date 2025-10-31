@@ -7,7 +7,8 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --ext='ts,json,sql' --watch 'src/**/*.ts' --exec 'tsx src/index.ts' --ext 'ts,json,sql'"
+    "dev": "nodemon --ext='ts,json,sql' --watch 'src/**/*.ts' --exec 'tsx src/index.ts' --ext 'ts,json,sql'",
+    "start": "tsx src/index.ts"
   },
   "dependencies": {},
   "devDependencies": {
