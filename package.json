@@ -7,10 +7,13 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon --ext='ts,json,sql' --watch 'src/**/*.ts' --exec 'tsx src/index.ts' --ext 'ts,json,sql'"
   },
-  "dependencies": {
-    "socket.io-client": "^4.8.1",
-    "socketio": "^1.0.0"
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
   }
 }
