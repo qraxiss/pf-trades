@@ -15,7 +15,11 @@ const socket = new WebSocket(
     "wss://frontend-api-v3.pump.fun/socket.io/?EIO=4&transport=websocket"
 );
 
-socket.onclose = console.log;
+socket.onclose = (e: Event)=>{
+    console.log(e)
+    throw new Error('closed')
+};
+
 socket.onerror = console.log;
 socket.onopen = (e: Event) => {
     console.log(e);
